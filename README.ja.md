@@ -36,8 +36,9 @@ REST／GraphQL API でコンテンツを配信し、フロントエンドは自�
 - [Sanity Studio](https://www.sanity.io/) ![](https://shvyac.github.io/b/sanity-io/sanity.svg) - クラウド型の Sanity Content Lake 向けの、React ベースでオープンソースの編集画面（Sanity は「Content Operating System」を標榜）。 ([GitHub](https://github.com/sanity-io/sanity))
 - [Squidex](https://squidex.io/) ![](https://shvyac.github.io/b/Squidex/squidex.svg) - オープンソース（MIT）の .NET 製ヘッドレス CMS・コンテンツハブ。MongoDB、PostgreSQL、MySQL、SQL Server に対応。 ([GitHub](https://github.com/Squidex/squidex))
 - [CrafterCMS](https://craftercms.com/) ![](https://shvyac.github.io/b/craftersoftware/craftercms.svg) - Git ベースでヘッドレス志向のエンタープライズ CMS（Java 製）。CrafterCMS AI でエージェント型のコンテンツ作成と MCP プラグインを追加。 ([GitHub](https://github.com/craftersoftware/craftercms))
-- [Hatamoto](https://hatamoto.dev/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Zen-Labs-Corp/hatamoto.svg) - Go 製のセルフホスト型 CMS。署名付き WebAssembly プラグイン、自動アップデート、MCP 対応、AI 分析を内蔵（WordPress 代替を志向）。 ([GitHub](https://github.com/Zen-Labs-Corp/hatamoto))
-- [microfeed](https://github.com/microfeed/microfeed) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microfeed/microfeed.svg) - Cloudflare 上でセルフホストするエージェント型 CMS（ポッドキャスト、ブログ、写真、動画など）。v1.1 で MCP サーバーと公開タグを追加。
+- [Hatamoto](https://hatamoto.dev/) ![](https://shvyac.github.io/b/Zen-Labs-Corp/hatamoto.svg) - Go 製のセルフホスト型 CMS。署名付き WebAssembly プラグイン、自動アップデート、MCP 対応、AI 分析を内蔵（WordPress 代替を志向）。 ([GitHub](https://github.com/Zen-Labs-Corp/hatamoto))
+- [microfeed](https://github.com/microfeed/microfeed) ![](https://shvyac.github.io/b/microfeed/microfeed.svg) - Cloudflare 上でセルフホストするエージェント型 CMS（ポッドキャスト、ブログ、写真、動画など）。v1.1 で MCP サーバーと公開タグを追加。
+- [Andesine](https://github.com/vriteio/andesine) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/vriteio/andesine.svg) - Vrite 製のオープンソース（AGPL-3.0）コンテンツワークスペース。ヘッドレス CMS・ナレッジベース・ドキュメント基盤を一体化し、リアルタイム Markdown 編集、GitHub との双方向同期、API／SDK、MCP サーバーを内蔵。
 
 ---
 
@@ -61,7 +62,7 @@ REST／GraphQL API でコンテンツを配信し、フロントエンドは自�
 - [Craft CMS](https://craftcms.com/) ![](https://shvyac.github.io/b/craftcms/cms.svg) - コンテンツ構造を柔軟に設計できる PHP 製 CMS（商用ライセンス、Pixel & Tonic 製）。 ([GitHub](https://github.com/craftcms/cms))
 - [Pimcore](https://pimcore.com/) ![](https://shvyac.github.io/b/pimcore/pimcore.svg) - オープンコアのデータ・体験管理基盤（PIM、MDM、DAM、CMS、EC）。 ([GitHub](https://github.com/pimcore/pimcore))
 - [Typecho](https://typecho.org/) ![](https://shvyac.github.io/b/typecho/typecho.svg) - 軽量な PHP 製ブログ。 ([GitHub](https://github.com/typecho/typecho))
-- [Kaleta](https://github.com/phprs-cms/kaletacms) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/phprs-cms/kaletacms.svg) - ビジュアルページビルダーとトークン式デザインシステムを備えた PHP 製のビジネスサイト向けオープンソース CMS。MCP 経由で Claude から操作可能。
+- [Kaleta](https://github.com/phprs-cms/kaletacms) ![](https://shvyac.github.io/b/phprs-cms/kaletacms.svg) - ビジュアルページビルダーとトークン式デザインシステムを備えた PHP 製のビジネスサイト向けオープンソース CMS。MCP 経由で Claude から操作可能。
 
 ---
 

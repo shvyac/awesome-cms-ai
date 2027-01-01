@@ -36,8 +36,9 @@ Content via REST / GraphQL APIs; bring your own front end.
 - [Sanity Studio](https://www.sanity.io/) ![](https://shvyac.github.io/b/sanity-io/sanity.svg) - Open-source, React-based editing studio for the hosted Sanity Content Lake ("Content Operating System"). ([GitHub](https://github.com/sanity-io/sanity))
 - [Squidex](https://squidex.io/) ![](https://shvyac.github.io/b/Squidex/squidex.svg) - Open-source (MIT) .NET headless CMS and content hub; supports MongoDB, PostgreSQL, MySQL, and SQL Server. ([GitHub](https://github.com/Squidex/squidex))
 - [CrafterCMS](https://craftercms.com/) ![](https://shvyac.github.io/b/craftersoftware/craftercms.svg) - Git-based, headless-first enterprise CMS (Java); CrafterCMS AI adds agentic authoring and an MCP plugin. ([GitHub](https://github.com/craftersoftware/craftercms))
-- [Hatamoto](https://hatamoto.dev/) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Zen-Labs-Corp/hatamoto.svg) - Self-hosted Go CMS with signed WebAssembly plugins, auto-updates, MCP support and built-in AI analytics (positioned as a WordPress alternative). ([GitHub](https://github.com/Zen-Labs-Corp/hatamoto))
-- [microfeed](https://github.com/microfeed/microfeed) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/microfeed/microfeed.svg) - Agentic CMS self-hosted on Cloudflare (podcasts, blogs, photos, videos, links); v1.1 adds an MCP server and public tags.
+- [Hatamoto](https://hatamoto.dev/) ![](https://shvyac.github.io/b/Zen-Labs-Corp/hatamoto.svg) - Self-hosted Go CMS with signed WebAssembly plugins, auto-updates, MCP support and built-in AI analytics (positioned as a WordPress alternative). ([GitHub](https://github.com/Zen-Labs-Corp/hatamoto))
+- [microfeed](https://github.com/microfeed/microfeed) ![](https://shvyac.github.io/b/microfeed/microfeed.svg) - Agentic CMS self-hosted on Cloudflare (podcasts, blogs, photos, videos, links); v1.1 adds an MCP server and public tags.
+- [Andesine](https://github.com/vriteio/andesine) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/vriteio/andesine.svg) - Open-source (AGPL-3.0) content workspace from Vrite: headless CMS, knowledge base and docs platform in one, with real-time Markdown editing, two-way GitHub sync, an API / SDK and a built-in MCP server.
 
 ---
 
@@ -61,7 +62,7 @@ Traditional CMSs that manage and render the site.
 - [Craft CMS](https://craftcms.com/) ![](https://shvyac.github.io/b/craftcms/cms.svg) - Flexible content-modeling PHP CMS (commercial license; by Pixel & Tonic). ([GitHub](https://github.com/craftcms/cms))
 - [Pimcore](https://pimcore.com/) ![](https://shvyac.github.io/b/pimcore/pimcore.svg) - Open-core data & experience platform (PIM, MDM, DAM, CMS, commerce). ([GitHub](https://github.com/pimcore/pimcore))
 - [Typecho](https://typecho.org/) ![](https://shvyac.github.io/b/typecho/typecho.svg) - Lightweight PHP blogging platform. ([GitHub](https://github.com/typecho/typecho))
-- [Kaleta](https://github.com/phprs-cms/kaletacms) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/phprs-cms/kaletacms.svg) - Open-source PHP CMS for business websites with a visual page builder and a token design system; Claude can operate it over MCP.
+- [Kaleta](https://github.com/phprs-cms/kaletacms) ![](https://shvyac.github.io/b/phprs-cms/kaletacms.svg) - Open-source PHP CMS for business websites with a visual page builder and a token design system; Claude can operate it over MCP.
 
 ---
 
